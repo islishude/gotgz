@@ -11,7 +11,7 @@ require (
 	github.com/klauspost/pgzip v1.3.1
 	github.com/mikelolasagasti/xz v1.0.1
 	github.com/pierrec/lz4/v4 v4.1.34
-	github.com/ulikunitz/xz v0.5.17
+	github.com/ulikunitz/xz v0.5.18
 	golang.org/x/sys v0.50.0
 )
 
